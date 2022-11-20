@@ -34,6 +34,13 @@ RUN su vscode -c "umask 0002 && . /usr/local/sdkman/bin/sdkman-init.sh && sdk in
 			"VARIANT": "11"
 		}
 	},
+	"features": {
+        "ghcr.io/devcontainers/features/docker-from-docker:1": {
+            "version": "latest",
+            "enableNonRootDocker": "true",
+            "moby": "true"
+        }
+    },
 	"customizations": {
 		"vscode": {
 			// Set *default* container specific settings.json values on container create.
