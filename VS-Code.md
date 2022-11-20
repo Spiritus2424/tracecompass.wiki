@@ -10,7 +10,7 @@ Requirements:
 
 Dev Container:
 -------------
-- Create .devcontainer/Dockerfile
+- Create `.devcontainer/Dockerfile` file
 - Create `.devcontainer/devcontainer.json` file
 
 ```
